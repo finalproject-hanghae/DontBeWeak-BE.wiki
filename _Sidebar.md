@@ -3,7 +3,7 @@
 * [아이템 구매 기록]
 * [아이템 등록(서버)]
 
-### **기술 의사 결정**
+### 기술 의사 결정
 * [Refresh Token]
 * [MySql]
 * [Jenkins/Docker]
