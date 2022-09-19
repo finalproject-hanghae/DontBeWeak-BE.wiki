@@ -7,3 +7,7 @@
 * [Refresh Token]
 * [MySql]
 * [Jenkins/Docker]
+
+### **유저 피드백 반영**
+* [복용 완료 취소]
+* [등록한 영양제 삭제]
