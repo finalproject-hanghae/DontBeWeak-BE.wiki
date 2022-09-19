@@ -1,6 +1,5 @@
 ### **Trouble Shooting**
 * [영양제 복용 기록 관리](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/%EC%98%81%EC%96%91%EC%A0%9C-%EB%B3%B5%EC%9A%A9-%EA%B8%B0%EB%A1%9D-%EA%B4%80%EB%A6%AC)
-
 * [아이템 구매 기록]
 * [아이템 등록(서버)]
 
