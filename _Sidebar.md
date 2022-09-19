@@ -4,9 +4,9 @@
 * [아이템 등록(서버)](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-%EB%93%B1%EB%A1%9D)
 
 ### **기술 의사 결정**
-* [Refresh Token]
-* [MySql]
-* [Jenkins/Docker]
+* [Refresh Token](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/Refresh-Token)
+* [Mysql](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/Mysql)
+* [Jenkins/Docker](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/Jenkins/Docker)
 
 ### **유저 피드백 반영**
 * [복용 완료 취소](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/%EB%B3%B5%EC%9A%A9-%EC%99%84%EB%A3%8C-%EC%B7%A8%EC%86%8C)
