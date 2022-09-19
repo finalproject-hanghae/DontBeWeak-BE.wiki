@@ -9,5 +9,5 @@
 * [Jenkins/Docker]
 
 ### **유저 피드백 반영**
-* [복용 완료 취소]
+* [복용 완료 취소](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/%EB%B3%B5%EC%9A%A9-%EC%99%84%EB%A3%8C-%EC%B7%A8%EC%86%8C)
 * [등록한 영양제 삭제]
