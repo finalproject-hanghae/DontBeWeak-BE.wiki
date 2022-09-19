@@ -10,4 +10,4 @@
 
 ### **유저 피드백 반영**
 * [복용 완료 취소](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/%EB%B3%B5%EC%9A%A9-%EC%99%84%EB%A3%8C-%EC%B7%A8%EC%86%8C)
-* [등록한 영양제 삭제]
+* [등록한 영양제 삭제](https://github.com/finalproject-hanghae/DontBeWeak-BE/wiki/%EB%93%B1%EB%A1%9D%ED%95%9C-%EC%98%81%EC%96%91%EC%A0%9C-%EC%82%AD%EC%A0%9C)
