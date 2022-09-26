@@ -14,5 +14,7 @@
 * 별다른 설치 및 복잡한 절차 없이 사용 가능하다.
 * Linux, macOS, Windows 를 포함한 모든 플랫폼에서의 프로젝트 빌드, 테스트, 배포를 쉽게 자동화할 수 있다. 
 
+2번의 경우, Jenkins/Docker를 사용하면
+
 -Jenkins를 사용하기 위해선 서버 설치가 필요
 -Jenkins는 Docker 환경에서 실행하는 것이 좋음(호환성 issue)
